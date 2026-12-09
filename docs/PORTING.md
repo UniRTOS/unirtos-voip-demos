@@ -1,7 +1,7 @@
 # 官方 SDK 兼容与适配边界
 
 本 Demo 依赖 `unirtos-voip` 组件和 GitHub 官方 UniRTOS SDK，
-目标为 EG800ZCN_LA / EG800Z QuecDuino EVB。SDK 源码、头文件、静态库和底包均保持官方版本。
+目标为 EG800ZCN_LA / EG800Z QuecZ EVB。SDK 源码、头文件、静态库和底包均保持官方版本。
 正常用户按 README 执行 `unirtos-cli env-setup`、`unirtos-cli build`，不需要应用 SDK 补丁。
 
 ## 构建与应用接入

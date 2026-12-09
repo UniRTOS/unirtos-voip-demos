@@ -1,6 +1,6 @@
 /**
  * @file voip_board.c
- * @brief EG800Z QuecDuino V1.0 的 LED、S2/S3、功放和 ES8311 适配。
+ * @brief EG800Z QuecZ V1.0 的 LED、S2/S3、功放和 ES8311 适配。
  * @note 引脚编号为模组物理 Pin。依据 EVB 原理图第 1～3 页及本工程引脚映射。
  */
 #include "voip_board.h"

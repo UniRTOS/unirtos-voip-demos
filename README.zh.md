@@ -2,7 +2,7 @@
 
 中文 | [English](README.md)
 
-EG800Z QuecDuino EVB 双向语音通话示例，通过 `unirtos-cli` 获取依赖并使用官方 SDK 编译。
+EG800Z QuecZ EVB 双向语音通话示例，通过 `unirtos-cli` 获取依赖并使用官方 SDK 编译。
 
 ## 功能说明
 
@@ -13,7 +13,7 @@ EG800Z QuecDuino EVB 双向语音通话示例，通过 `unirtos-cli` 获取依�
 
 ## 硬件要求
 
-- EG800ZCN_LA / EG800Z QuecDuino EVB、板载 MIC 和外接喇叭。
+- EG800ZCN_LA / EG800Z QuecZ EVB、板载 MIC 和外接喇叭。
 - 可用的数据 SIM、蜂窝天线、USB 数据线及稳定供电。
 - 两端可访问的 SIP 服务器及两个不同账号；另一端使用开发板或 MicroSIP。
 - PC 安装 QFlash 和串口助手，控制端口使用 **Quectel USB AT Port**。

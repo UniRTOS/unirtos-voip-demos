@@ -1,6 +1,6 @@
 /**
  * @file voip_demo_config.h
- * @brief EG800Z QuecDuino SIP 通话演示配置；直接在本文件填写账号、服务器和音量。
+ * @brief EG800Z QuecZ SIP 通话演示配置；直接在本文件填写账号、服务器和音量。
  */
 #ifndef VOIP_DEMO_CONFIG_H
 #define VOIP_DEMO_CONFIG_H
@@ -61,7 +61,7 @@
 #ifndef VOIP_DEMO_SIM_HOT_SWAP
 #define VOIP_DEMO_SIM_HOT_SWAP 1
 #endif
-/* 插卡时 SIM_DET 的电平：0 低，1 高。当前 QuecDuino EVB 实测拔卡为 0、插卡为 1。
+/* 插卡时 SIM_DET 的电平：0 低，1 高。当前 QuecZ EVB 实测拔卡为 0、插卡为 1。
  * Pin79 读数已在 2026-11-12 板测确认；其他板型须按实际卡座验证，不能沿用平台默认值。 */
 #ifndef VOIP_DEMO_SIM_INSERT_LEVEL
 #define VOIP_DEMO_SIM_INSERT_LEVEL 1

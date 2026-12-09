@@ -2,7 +2,7 @@
 
 [中文](README.zh.md) | English
 
-Bidirectional voice calls on the EG800Z QuecDuino EVB, using `unirtos-cli` and the official SDK.
+Bidirectional voice calls on the EG800Z QuecZ EVB, using `unirtos-cli` and the official SDK.
 
 ## Features
 
@@ -13,7 +13,7 @@ Bidirectional voice calls on the EG800Z QuecDuino EVB, using `unirtos-cli` and t
 
 ## Hardware Requirements
 
-- EG800ZCN_LA / EG800Z QuecDuino EVB, onboard microphone and external speaker.
+- EG800ZCN_LA / EG800Z QuecZ EVB, onboard microphone and external speaker.
 - A working data SIM, cellular antenna, USB cable and stable power.
 - A reachable SIP server and two different accounts; use another board or MicroSIP as the peer.
 - QFlash and a serial terminal on the PC. Send commands through **Quectel USB AT Port**.

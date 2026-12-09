@@ -1,6 +1,6 @@
 /**
  * @file voip_demo.c
- * @brief EG800Z QuecDuino 单路 SIP/PCMA 通话示例。
+ * @brief EG800Z QuecZ 单路 SIP/PCMA 通话示例。
  * @note 只有控制任务调用阻塞接口；AT 和按键任务传递参数副本。
  */
 #include "qosa_sys.h"
